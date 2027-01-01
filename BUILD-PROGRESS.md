@@ -7,14 +7,14 @@ This file is updated hourly with the current state of all Infinitum products. We
 ## Active Products & Recent Activity
 
 ### Core Platform (infinitum-nexus)
-- PRODUCT-DELIVERY.md tracks status of Firmament, Cumulus://ID, Data Exchange, Spectre, Architect, SCALVS.ai, METATRON, HRVST, eidetic, FIRM, Cumulus://Cloud, Cumulus://Mail, VEIL, FABRIC, ARGUS, ÆTHER, EON, and hardware stubs (DAEMON, SLUG, etc.).
+- PRODUCT-DELIVERY.md tracks status of Firmament, Cumulus://ID, Data Exchange, Spectre, Conductor, SCALVS.ai, METATRON, HRVST, eidetic, FIRM, Cumulus://Cloud, Cumulus://Mail, VEIL, FABRIC, ARGUS, ÆTHER, EON, and hardware stubs (DAEMON, SLUG, etc.).
 - Status ranges from Scaffolded to Partial/Core logic. Immediate next: deploys, wiring collectors, production storage.
 
 ### Recent Repositories (updated today)
 - **cumulus-exchange**: Active commits restoring stylesheets, adding product home (Cumulus://Cloud as Cumulus Drive), mobile shell, packaging corrections. Last commit ~13:04 UTC.
 - **hrvst**: Personal data exchange backend updates.
 - **scalvs-ai-metatron-bot**: Metatron motion bot icon.
-- **odin-daemon**, **eidetic**, **aether**, **fabric**, **architect**, and others maintained.
+- **odin-daemon**, **eidetic**, **aether**, **fabric**, **conductor**, and others maintained.
 
 ### Website Sources (do not modify unless instructed)
 - infinitum-corporation-site
